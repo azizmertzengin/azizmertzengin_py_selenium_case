@@ -1,4 +1,3 @@
-Requirements
 Ortamda Python3 (3.12.10 versiyonunda test edildi, çalışıyor.) kurulu olmalı.
 
 Aşağıdaki kütüphaneler pip yardımıyla kurulmalı.
